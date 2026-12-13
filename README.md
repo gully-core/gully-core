@@ -29,7 +29,7 @@
 
 # Gully Core
 
-Launchpads, DEXes and markets on one shared core. Built on PancakeSwap Infinity's audited core.
+Launchpads, DEXes and markets on one shared core. Built on the PancakeSwap Infinity core (forked).
 
 This repository holds the Solidity contracts: the settlement core, periphery and router, hooks, the
 launch kit, lockers, fee controllers, registries, governance, routed fills, limit orders and DCA,
