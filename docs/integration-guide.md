@@ -8,7 +8,7 @@ Addresses are not in this guide. Read them from `deployments/8453.json`, `deploy
 (links: [8453](../deployments/8453.json), [56](../deployments/56.json), [4663](../deployments/4663.json), [6714](../deployments/6714.json), [99901](../deployments/99901.json), [485590](../deployments/485590.json)).
 
 The TypeScript SDK is `@gullylabs/core-sdk` (MIT), with the `gullycore` CLI and the `@gullylabs/create-core-app`
-template beside it. Source: [gully-labs/gully-core-sdk](https://github.com/gully-labs/gully-core-sdk); its address book is
+template beside it. Source: [gully-core/gully-core-sdk](https://github.com/gully-core/gully-core-sdk); its address book is
 generated from the `deployments/` files of this repository and a sync check keeps the two equal.
 
 ```bash

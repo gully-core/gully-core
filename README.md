@@ -13,11 +13,11 @@
   <a href="https://app.gullycore.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/app-dark.svg"><img alt="Open the Gully Core app" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/app-light.svg" height="40"></picture></a>
   <a href="https://docs.gullycore.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/docs-dark.svg"><img alt="Docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/docs-light.svg" height="40"></picture></a>
   <a href="https://x.com/gullycore"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/x-dark.svg"><img alt="Gully Core on X" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/x-light.svg" height="40"></picture></a>
-  <a href="https://github.com/gully-labs/gully-core-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/github-dark.svg"><img alt="Gully Core SDK on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/github-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-core/gully-core-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/github-dark.svg"><img alt="Gully Core SDK on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/core/github-light.svg" height="40"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/gully-labs/gully-core/blob/HEAD/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/gully-labs/gully-core?color=FD7716"></a>
-  <a href="https://github.com/gully-labs/gully-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/gully-labs/gully-core/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/gully-core/gully-core/blob/HEAD/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/gully-core/gully-core?color=FD7716"></a>
+  <a href="https://github.com/gully-core/gully-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/gully-core/gully-core/actions/workflows/ci.yml/badge.svg"></a>
 </p>
 
 **What it is:** The Solidity contracts of [Gully Core](https://gullycore.xyz), with tests, deploy scripts and the public deployment records. Forked from PancakeSwap Infinity. GPL-2.0-or-later.  
